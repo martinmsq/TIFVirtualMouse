@@ -3,7 +3,7 @@ import time
 import numpy as np
 import mediapipe as mp
 import tensorflow as tf
-from playsound import playsound
+from playsound3 import playsound
 from training.FormatData import FormatData
 from DrawHand import DrawHand
 from ResourcePaths import resource_path
