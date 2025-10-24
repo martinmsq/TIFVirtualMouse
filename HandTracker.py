@@ -25,6 +25,7 @@ class HandTracker:
         # manage frames
         self.buffer = []
         self.latest_frame = None
+        self.count = 0
 
         # config models gesture
         self.model_gestures = tf.lite.Interpreter(resource_path('model/gesture/gesture_lstm_multiclass.tflite'))
@@ -103,6 +104,7 @@ class HandTracker:
                 # ========== TEST MODELS GESTURE
 
                 format_frame = self.format_data.extract_align_coordinates(self.latest_frame)
+                '''
                 self.buffer.append(format_frame)
                 if len(self.buffer) > self.T:
                     self.buffer.pop(0)
@@ -152,11 +154,16 @@ class HandTracker:
                 should_highlight = time.time() < self.highlight_until
                 if should_highlight:
                     self.draw_hand.draw_landmark_detected(frame, width, radius=15)
+                '''
+
+                self.count += 1
+                self.format_data.format_coordinates(934, 1, format_frame)
 
             # display frames in video
             cv2.imshow('Visionic', frame)
 
-            if cv2.waitKey(1) & 0xFF == ord('q'):
+            if cv2.waitKey(1) & 0xFF == ord('q') or self.count == 30:
+                self.format_data.write_file('training/example.csv')
                 break
 
         # free resources
