@@ -2,55 +2,50 @@
 
 # Visionic
 
-A cutting-edge hand gesture recognition system that transforms natural hand movements into precise mouse control. Built with modern computer vision and machine learning techniques, Visionic provides an intuitive and accessible way to interact with your computer.
+Sistema de reconocimiento de gestos manuales que transforma movimientos naturales de la mano en un control preciso del ratón. Desarrollado con técnicas modernas de visión por computadora y aprendizaje automático, Visionic ofrece una forma intuitiva y accesible de interactuar con la computadora.
 
-## Features
+## Características
 
-- 🖱️ Precise hand gesture recognition for mouse control
-- 🎯 Smooth cursor movement using hand tracking
-- 🎵 Configurable sound feedback for gestures
-- 📱 Support for both external and internal webcams
-- 🎨 Real-time camera visualization
-- 🛠️ Customizable settings through a user-friendly GUI
+- 🖱️ Reconocimiento preciso de mano y gestos para controlar el ratón
+- 🎵 Retroalimentación sonora configurable para los gestos
+- 📷 Compatibilidad con cámaras web externas e integradas
+- 🛑 Visualización de la cámara en tiempo real
+- 🛠️ Configuración personalizable a través de una interfaz gráfica sencilla
   
-## Getting Started
+## Comenzar
 
-1. Clone the repository:
+> [!NOTE]
+> Asegurarse de tener instalado en su ordenador Git y Python 3.12.8
+
+1. Clona el repositorio:
 ```bash
 git clone https://github.com/MartinMosqueira/TIFVirtualMouse.git
 cd TIFVirtualMouse
 ```
 
-2. Create and activate a virtual environment:
+2. Crea y activa un entorno virtual:
 ```bash
 python -m venv venv
-source venv/bin/activate  # On Windows: venv\Scripts\activate
+source venv/bin/activate  # En Windows: venv\Scripts\activate
 ```
 
-3. Install dependencies:
+3. Instala dependencias:
 ```bash
 pip install -r requirements.txt
 ```
 
-4. Run the application:
+4. Ejecutar la aplicación:
 ```bash
 python main.py
 ```
 
-## Configuration
+## Configuración
 
-The application can be configured through the GUI interface:
-- Toggle sound feedback
-- Switch between external and internal camera
-- Enable/disable camera visualization
+La aplicación se puede configurar desde la interfaz gráfica:
+- Activar o desactivar la retroalimentación sonora
+- Cambiar entre la cámara externa y la integrada
+- Activar o desactivar la visualización de la cámara
 
-## Usage
+## Licencia
 
-1. Launch the application using `python main.py`
-2. Configure your preferences in the GUI
-3. Click "Start" to begin hand tracking
-4. Use your hand gestures to control the mouse
-
-## License
-
-This project is licensed under the LNC-PE - see the LICENSE file for details.
+Este proyecto se distribuye bajo la licencia LNC-PE. Consulta el archivo LICENSE para obtener más información.
